@@ -1,4 +1,4 @@
-package part4_exceptions;
+package part2_exceptions;
 
 public class ThrowsDemoWithDeclaration {
     public void getKey() {
